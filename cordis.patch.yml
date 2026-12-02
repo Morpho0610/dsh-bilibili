@@ -1,0 +1,4 @@
+- insert:
+    - id: tool-bilibili
+      name: '@local/dsh-bilibili'
+      config: {}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Bilibili tools",
+    "description": "Read Bilibili data, log in by scanning a QR code, and act: like, comment, follow.",
+    "detail": "docs/DETAIL.md"
+  }
+}

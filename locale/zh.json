@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "B站助手",
+    "description": "查 B站 数据、扫码登录，并能点赞、发评论、关注 UP 主。",
+    "detail": "docs/DETAIL.md"
+  }
+}
