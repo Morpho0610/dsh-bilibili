@@ -10,6 +10,7 @@
  * @module @local/dsh-bilibili
  */
 import fs from 'node:fs'
+import os from 'node:os'
 import { defineTool } from '@deepseek-ai/dsh-tools'
 import {
   BiliError,
@@ -35,7 +36,7 @@ const inject = ['tools']
 const CRED_KEY = 'BILI_SESSDATA'
 
 /** 脚本时代的 cookie 位置，仅作兼容读取。 */
-const LEGACY_COOKIE_FILE = '/root/.dsh/bilibili/cookie.txt'
+const LEGACY_COOKIE_FILE = os.homedir() + '/.dsh/bilibili/cookie.txt'
 
 /** 单次接口调用的最长等待时间。 */
 const TIMEOUT_MS = 20000

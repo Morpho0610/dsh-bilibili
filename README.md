@@ -7,7 +7,7 @@
 ## 目录结构
 
 ```
-plugins/dsh-bilibili/
+/opt/dsh-plugins/dsh-bilibili/
 ├── package.json          # 包清单（dsh.bundle.patch + qrcode 依赖）
 ├── cordis.patch.yml      # bundle patch：插入插件行
 ├── index.js              # 三个工具：bilibili / bilibili_login / bilibili_act
@@ -43,6 +43,8 @@ plugins/dsh-bilibili/
 # 在 DSH 的 Web/Desktop 里：Plugins → Add plugin → 选这个目录
 # 或由 agent 调用 plugin_manager install_bundle，target 指向该绝对路径
 ```
+
+安装位置放 `/opt/dsh-plugins/dsh-bilibili`，不要放进 workspace——插件是 DSH 级服务，跨会话常驻。
 
 依赖：`qrcode`（生成登录二维码）。安装后在该目录执行一次 `npm install`（插件目录为 link 安装，profile 不会代装依赖）。
 
