@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-bilibili",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "description": "Bilibili tools: read stats/comments/search, QR-code login, and write actions (like, comment, follow)",
@@ -18,18 +18,21 @@
     "docs",
     "icon.svg"
   ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
   "peerDependencies": {
     "@deepseek-ai/dsh-tools": "*"
-  },
-  "dsh": {
-    "bundle": {
-      "patch": "./cordis.patch.yml"
-    }
   },
   "dependencies": {
     "qrcode": "^1.5.4"
   },
   "devDependencies": {
     "jsqr": "^1.4.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
   }
 }

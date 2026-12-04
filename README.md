@@ -48,6 +48,10 @@
 
 依赖：`qrcode`（生成登录二维码）。安装后在该目录执行一次 `npm install`（插件目录为 link 安装，profile 不会代装依赖）。
 
+
+## 兼容性
+
+需要 DeepSeek Harness ≥ **0.2.2-rc.5**。已在 `package.json` 的 `engines.dsh` 声明，装到别的机器上时由 `plugin_manager` 自动校验，版本不满足会直接拦下，不必人工核对版本。
 ## 限制
 
 - 只读接口不需要登录；搜索已强制要求登录。
